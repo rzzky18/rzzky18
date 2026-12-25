@@ -31,10 +31,11 @@ Asisten AI desktop untuk Windows yang mengutamakan privasi lokal sekaligus fleks
 
 | Proyek | Deskripsi Singkat | Tech Stack |
 | :--- | :--- | :--- |
-| **[Hand Gesture Controller](https://github.com/rzzky18/GANTI_LINK_REPO)** | Kontrol PC tanpa mouse menggunakan deteksi gerakan tangan *real-time* lewat webcam untuk klik, scroll, dan pengaturan volume. | `Python` `OpenCV` `MediaPipe` `PyAutoGUI` |
-| **[YOLOv5 Buah — Eksperimen Labeling](https://github.com/rzzky18/GANTI_LINK_REPO)** | Studi perbandingan deteksi 5 jenis buah menggunakan strategi anotasi **Per Objek** vs **Per Grup** (evaluasi *accuracy*, *loss*, dan *precision*). | `Python` `YOLOv5` `Computer Vision` `Object Detection` |
-| **[Chat Bot](https://github.com/rzzky18/GANTI_LINK_REPO)** | Chatbot interaktif berbasis Python untuk kebutuhan percakapan maupun bantuan tugas operasional harian. | `Python` *(tambahkan library/API utama)* |
-| **[Rename File Bot](https://github.com/rzzky18/GANTI_LINK_REPO)** | Alat automasi *batch* untuk mengganti nama banyak file sekaligus secara terstruktur guna memangkas pekerjaan manual merapikan arsip. | `Python` `File Automation` |
+| **[Hand Gesture Controller](https://github.com/rzzky18/hand-gesture-controller)** | Kontrol PC tanpa mouse menggunakan deteksi gerakan tangan *real-time* lewat webcam untuk klik, scroll, dan pengaturan volume. | `Python` `OpenCV` `MediaPipe` `PyAutoGUI` |
+| **[YOLOv5 Buah — Eksperimen Labeling](https://github.com/rzzky18/fruit-detetction-yolov5)** | Studi perbandingan deteksi 5 jenis buah menggunakan strategi anotasi **Per Objek** vs **Per Grup** (evaluasi *accuracy*, *loss*, dan *precision*). | `Python` `YOLOv5` `Computer Vision` `Object Detection` |
+| **[CNN & BERT AI Projects](https://github.com/rzzky18/cnn-bert-projects)** | Dua eksperimen AI terapan: **klasifikasi gambar pakaian** menggunakan CNN dan **analisis sentimen teks** menggunakan BERT. |
+| **[Chat Bot](https://github.com/rzzky18/Chat-Bot)** | Chatbot interaktif berbasis Python untuk kebutuhan percakapan maupun bantuan tugas operasional harian. | `Python` *(tambahkan library/API utama)* |
+| **[Rename File Bot](https://github.com/rzzky18/rename-file-bot)** | Alat automasi *batch* untuk mengganti nama banyak file sekaligus secara terstruktur guna memangkas pekerjaan manual merapikan arsip. | `Python` `File Automation` |
 
 > 
 
