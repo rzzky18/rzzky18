@@ -19,7 +19,7 @@ Pengembang Python otodidak yang berfokus membangun sistem AI lokal, *computer vi
 
 ## Proyek Unggulan
 
-### 1. [Kuuuu — Asisten AI Pribadi Desktop](https://github.com/rzzky18/GANTI_NAMA_REPO_SHOWCASE) ![Private Showcase](https://img.shields.io/badge/Private-Showcase-E11D48?style=flat-square)
+### 1. [Kuuuu — Asisten AI Pribadi Desktop][(https://github.com/rzzky18/Kuu-personal-lokal-Assistant](https://github.com/rzzky18/Kuu-personal-lokal-Assistant) ![Private Showcase](https://img.shields.io/badge/Private-Showcase-E11D48?style=flat-square)
 
 Asisten AI desktop untuk Windows yang mengutamakan privasi lokal sekaligus fleksibel dipakai di laptop berspesifikasi konsumen (RAM 8 GB / VRAM 6 GB).
 
