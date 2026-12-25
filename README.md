@@ -10,7 +10,7 @@ Saya pengembang Python otodidak yang berfokus membangun **sistem AI lokal**, **c
 Asisten AI yang berjalan secara lokal (*offline*) tanpa ketergantungan pada API berbayar—menjaga privasi data dan menekan biaya operasional.
 - **Fitur utama:** [misal: percakapan lokal, penyimpanan riwayat otomatis, antarmuka desktop, atau perintah suara/buka aplikasi]
 - **Tech:** Python | [misal: Ollama / llama.cpp | SQLite | UI framework yang dipakai]
-- **Demo & Kode:** [Link Video Demo] | [Link Repo]
+- **Demo & Kode:** 
 
 ### 2. [Hand Gesture Controller](TEMPEL_LINK_REPO_LAMA)
 Sistem kontrol PC tanpa mouse menggunakan deteksi gerakan tangan *real-time* lewat webcam untuk klik, *scroll*, dan pengaturan volume. Dapat digunakan untuk interaksi AI, automasi, maupun teknologi bantu (*assistive tech*).
@@ -28,12 +28,11 @@ Chatbot interaktif berbasis Python yang dirancang untuk membantu kebutuhan perca
 Alat automasi *batch* untuk mengganti nama banyak file sekaligus secara terstruktur—mengurangi pekerjaan manual berulang saat merapikan arsip folder.
 - **Tech:** Python | File Automation
 
-*(Opsional: tambahkan 1 proyek **Game Playable** atau **Automasi Rekap Stok/Penjualan** di sini bila sudah diunggah)*
 
 ---
 
 ## Keahlian & Tools
-- **Bahasa & Data:** Python, [SQLite / pandas / Excel — hapus yang belum dipakai]
+- **Bahasa & Data:** Python, [SQLite / pandas / Excel
 - **AI & Computer Vision:** OpenCV, MediaPipe, YOLOv5, [Ollama / LLM Lokal]
 - **Automasi & GUI:** PyAutoGUI, Kivy, [QSS/PyQt atau library GUI lain]
 - **Lingkungan Kerja:** Linux, Git & GitHub
