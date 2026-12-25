@@ -1,57 +1,50 @@
-# 👋 Halo! Aku Rzzky
+# Halo, saya Muhammad Rizky Purnama (Rzzky)
 
-Selamat datang di sarang proyek-proyek Python-ku 🐍  
-Aku suka bikin bot, main-main sama AI, dan bikin hidup jadi lebih praktis lewat otomasi.
-
----
-
-## 🚀 Proyek Pilihan
-
-### 🔁 [Rename File Bot](https://github.com/rzzky18/rename-file-bot)
-Bot simpel untuk mengubah nama banyak file sekaligus — cocok buat kamu yang suka rapi-rapi folder!
-
-### 💬 [Chat Bot](https://github.com/rzzky18/chat-bot)
-Chatbot interaktif yang bisa kamu pakai untuk berbagai keperluan — dari ngobrol santai sampai bantu kerjaan.
-
-### ✋ [Hand Gesture Controller](https://github.com/rzzky18/hand-gesture-controller)  
-Kontrol PC tanpa menyentuh mouse!  
-Deteksi gerakan tangan real-time menggunakan OpenCV + MediaPipe untuk klik, scroll, volume, dan lainnya.  
-Cocok untuk proyek AI interaktif, automation, atau assistive tech berbasis gesture.
-
-🧠 Python | 🖱️ PyAutoGUI | 🎥 OpenCV | 🤖 MediaPipe  
-
-### 🍎 [YOLOv5 Buah - Perbandingan Labeling](https://github.com/rzzky18/fruit-detetction-yolov5)  
-Eksperimen mendeteksi 5 jenis buah dengan dua metode labeling berbeda:  
-📦 **Per Objek:** Setiap buah dilabeli satu per satu  
-🖼️ **Per Grup:** Semua buah dilabeli sebagai satu kesatuan dalam gambar  
-Proyek ini membandingkan hasil akurasi deteksi, loss, dan precision antar kedua metode tersebut.  
-🧠 YOLOv5 | 🖼️ Computer Vision | 🔍 Object Detection
+Saya pengembang Python otodidak yang berfokus membangun **sistem AI lokal**, **computer vision**, dan **alat automasi** untuk mempercepat pekerjaan nyata. Terbiasa mengubah ide menjadi prototipe fungsional yang siap diuji dan digunakan.
 
 ---
 
-## 🧰 Tools & Bahasa yang Dipakai
+## Proyek Unggulan
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Kivy](https://img.shields.io/badge/Kivy-4E8C9C?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+### 1. [Nama Proyek AI Lokal] *(Baru / Tambahkan Repo)*
+Asisten AI yang berjalan secara lokal (*offline*) tanpa ketergantungan pada API berbayar—menjaga privasi data dan menekan biaya operasional.
+- **Fitur utama:** [misal: percakapan lokal, penyimpanan riwayat otomatis, antarmuka desktop, atau perintah suara/buka aplikasi]
+- **Tech:** Python | [misal: Ollama / llama.cpp | SQLite | UI framework yang dipakai]
+- **Demo & Kode:** [Link Video Demo] | [Link Repo]
+
+### 2. [Hand Gesture Controller](TEMPEL_LINK_REPO_LAMA)
+Sistem kontrol PC tanpa mouse menggunakan deteksi gerakan tangan *real-time* lewat webcam untuk klik, *scroll*, dan pengaturan volume. Dapat digunakan untuk interaksi AI, automasi, maupun teknologi bantu (*assistive tech*).
+- **Tech:** Python | OpenCV | MediaPipe | PyAutoGUI
+
+### 3. [YOLOv5 Buah — Eksperimen Perbandingan Labeling](TEMPEL_LINK_REPO_LAMA)
+Studi perbandingan performa deteksi 5 jenis buah menggunakan dua strategi anotasi dataset berbeda: **Per Objek** (satuan) vs **Per Grup** (satu kesatuan). Mengevaluasi pengaruh metode *labeling* terhadap *accuracy*, *loss*, dan *precision*.
+- **Tech:** Python | YOLOv5 | Computer Vision | Object Detection
+
+### 4. [Chat Bot](TEMPEL_LINK_REPO_LAMA)
+Chatbot interaktif berbasis Python yang dirancang untuk membantu kebutuhan percakapan maupun tugas operasional sehari-hari.
+- **Tech:** Python | [Tambahkan library/API utama yang dipakai]
+
+### 5. [Rename File Bot](TEMPEL_LINK_REPO_LAMA)
+Alat automasi *batch* untuk mengganti nama banyak file sekaligus secara terstruktur—mengurangi pekerjaan manual berulang saat merapikan arsip folder.
+- **Tech:** Python | File Automation
+
+*(Opsional: tambahkan 1 proyek **Game Playable** atau **Automasi Rekap Stok/Penjualan** di sini bila sudah diunggah)*
 
 ---
 
-## 😄 Tentang Aku
-
-- Lagi fokus ngembangin tools berbasis Python.
-- Suka ngoprek hal-hal baru yang bisa diotomatisasi.
-- Terbuka buat kolaborasi atau kerja bareng proyek kecil-menengah.
-
----
-
-## 📬 Kontak Aku
-
-- 📧 Email: acoount469@gmail.com
-- 🆔 Projects.co.id: Kyy_18
+## Keahlian & Tools
+- **Bahasa & Data:** Python, [SQLite / pandas / Excel — hapus yang belum dipakai]
+- **AI & Computer Vision:** OpenCV, MediaPipe, YOLOv5, [Ollama / LLM Lokal]
+- **Automasi & GUI:** PyAutoGUI, Kivy, [QSS/PyQt atau library GUI lain]
+- **Lingkungan Kerja:** Linux, Git & GitHub
 
 ---
 
-> “Code it until it works. Then refactor it like you mean it.” 🚧
+## Status & Kontak
+Saat ini **terbuka untuk posisi full-time maupun magang** di bidang: *Junior Python/Automation, AI Lokal & Integrasi, IT Support, atau QA Tester* (startup, agensi digital, maupun UMKM).
 
+- **Email:** [m.rizkypurnama56@gmail.com]
+- **LinkedIn / WhatsApp:** [082238162462]
+- **Projects.co.id:** Kyy_18
+
+> “Code it until it works. Then refactor it like you mean it.”
